@@ -251,7 +251,7 @@ emd_plot <- ggplot(results_df, aes(x = cell_type, y = earth_movers_distance, col
     axis.ticks.length = unit(-0.1, "inches")
   )
 
-output_path <- paste0(getwd(), '/figures/', 'emd_plot.png')
+output_path <- paste0(getwd(), '/figures/', 'emds_plot.png')
 ggsave(filename = output_path, plot = emd_plot, width = 8, height = 8, dpi = 300)
 
 #############################################################################################################
