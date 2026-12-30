@@ -1,6 +1,6 @@
 # Spatial transcriptomics of pre- and postmenopausal breast cancer
 
-**[View the full report](https://sean-otoole.github.io/BRCA_2024/)** (about 69 MB, so it may take a moment to load)
+**[View the full report](https://sean-otoole.github.io/BRCA_2024/)**
 
 > **Note:** The raw data are excluded for confidentiality reasons, so this repository is not intended to run on its own. It is shared as a portfolio piece documenting past work.
 
